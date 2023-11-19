@@ -22,7 +22,9 @@ npm start
 
 # Michał Kępka
 Issue [SpeedyBrains-Crew/Szybkonauk#6](https://github.com/SpeedyBrains-Crew/Szybkonauk/issues/6)
+
 Pull Request [Pull Request #5](https://github.com/SpeedyBrains-Crew/Szybkonauk/pull/5)
+
 Comment [Comment to pull request #5](https://github.com/SpeedyBrains-Crew/Szybkonauk/pull/5#issue-2000878127)
 
 # Jakub Izdebski
