@@ -8,6 +8,12 @@ Welcome to the SpeedyBrains-Crew-latex wiki!
 2. wait until everything loads
 3. click build/run button
 
+##### To run backend app:
+
+1. Navigate to _backend/szybkonauk_
+2. create **.env.example** to **.env**
+3. Start database from docker compose
+
 ```bash
 npm ci
 npx prisma migrate dev
