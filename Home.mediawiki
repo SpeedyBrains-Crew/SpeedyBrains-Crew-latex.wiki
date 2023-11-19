@@ -1,0 +1,37 @@
+Welcome to the SpeedyBrains-Crew-latex wiki!
+
+= APP =
+=== Installing ===
+
+===== To run mobile app: =====
+
+# open ''mobile/Szybkonauk' directory in Android Studio
+# wait until everything loads
+# click build/run button
+
+===== To run backend app: =====
+
+# Navigate to ''backend/szybkonauk''
+# create '''.env.example''' to '''.env'''
+# Start database from docker compose
+
+```bash
+npm ci
+npx prisma migrate dev
+npm start
+```
+
+= Michał Kępka =
+Issue [https://github.com/SpeedyBrains-Crew/Szybkonauk/issues/6 SpeedyBrains-Crew/Szybkonauk#6]
+
+Pull Request [https://github.com/SpeedyBrains-Crew/Szybkonauk/pull/5 Pull Request #5]
+
+Comment [https://github.com/SpeedyBrains-Crew/Szybkonauk/pull/5#issue-2000878127 Comment to pull request #5]
+
+= Jakub Izdebski =
+Issue [https://github.com/SpeedyBrains-Crew/Szybkonauk/issues/7 SpeedyBrains-Crew/Szybkonauk#7]
+
+Pull Request [https://github.com/SpeedyBrains-Crew/Szybkonauk/pull/8 Pull Request #8]
+
+Comment [https://github.com/SpeedyBrains-Crew/Szybkonauk/pull/8#pullrequestreview-1738636784 Comment to pull request #8]
+
