@@ -30,3 +30,7 @@ Comment [Comment to pull request #5](https://github.com/SpeedyBrains-Crew/Szybko
 # Jakub Izdebski
 Issue [SpeedyBrains-Crew/Szybkonauk#7](https://github.com/SpeedyBrains-Crew/Szybkonauk/issues/7)
 
+Pull Request [Pull Request #8](https://github.com/SpeedyBrains-Crew/Szybkonauk/pull/8)
+
+Comment [Comment to pull request #8](https://github.com/SpeedyBrains-Crew/Szybkonauk/pull/8#pullrequestreview-1738636784)
+
